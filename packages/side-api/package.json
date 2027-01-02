@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@types/lodash": "^4.14.199",
-    "electron": "^28.0.0"
+    "electron": "^42.11.16"
   },
   "repository": {
     "type": "git",
